@@ -1,0 +1,1 @@
+console.log("Guarda contantes utilizadas en el programa")

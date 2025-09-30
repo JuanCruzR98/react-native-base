@@ -1,0 +1,1 @@
+console.log("Se utiliza para consumir apis")

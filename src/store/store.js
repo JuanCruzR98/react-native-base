@@ -1,0 +1,1 @@
+console.log("controla los estados de la aplicacion");

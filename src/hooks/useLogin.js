@@ -1,0 +1,1 @@
+console.log("Se utiliza para almacenar hooks o elementos funcionales de los componentes")
